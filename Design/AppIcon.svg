@@ -1,0 +1,35 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3E5AB" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#AA7C11" />
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="#0F0F10"/>
+  <circle cx="810" cy="190" r="44" fill="#FF3B30"/>
+  <g transform="translate(290, 200)">
+    <rect width="440" height="620" rx="16" fill="#FFFFFF"/>
+    <path d="M 340 0 L 440 100 L 340 100 Z" fill="#D8D8D8"/>
+    <text x="220" y="380" font-family="Courier, monospace" font-size="22" font-weight="bold" text-anchor="middle" fill="#111111">SEAN</text>
+    <text x="220" y="415" font-family="Courier, monospace" font-size="18" text-anchor="middle" fill="#333333">We create. We direct.</text>
+    <text x="220" y="445" font-family="Courier, monospace" font-size="18" text-anchor="middle" fill="#333333">You watch.</text>
+    <text x="220" y="510" font-family="Courier, monospace" font-size="22" font-weight="bold" text-anchor="middle" fill="#111111">VASCO</text>
+    <text x="220" y="545" font-family="Courier, monospace" font-size="18" text-anchor="middle" fill="#333333">Action! Ready for the</text>
+    <text x="220" y="575" font-family="Courier, monospace" font-size="18" text-anchor="middle" fill="#333333">perfect take.</text>
+  </g>
+  <g transform="translate(170, 250)">
+    <rect width="380" height="220" rx="44" fill="url(#gold)"/>
+    <path d="M 280 215 L 320 265 L 330 215 Z" fill="url(#gold)"/>
+    <g fill="#FFFFFF">
+      <rect x="70" y="90" width="10" height="40" rx="5"/>
+      <rect x="100" y="70" width="10" height="80" rx="5"/>
+      <rect x="130" y="50" width="10" height="120" rx="5"/>
+      <rect x="160" y="80" width="10" height="60" rx="5"/>
+      <rect x="190" y="40" width="10" height="140" rx="5"/>
+      <rect x="220" y="65" width="10" height="90" rx="5"/>
+      <rect x="250" y="85" width="10" height="50" rx="5"/>
+      <rect x="280" y="95" width="10" height="30" rx="5"/>
+    </g>
+  </g>
+</svg>

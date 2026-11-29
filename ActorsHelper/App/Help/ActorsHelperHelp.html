@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Actor’s Helper Help</title>
+  <meta name="description" content="How to import scripts, rehearse with voices, and record self-tapes in Actor’s Helper.">
+  <!-- Self-contained: shipped inside the app (Help menu) and on the website. -->
+  <style>
+    :root { --bg:#0f0f10; --surface:#18181b; --text:#f4f4f5; --muted:#a1a1aa; --line:#2e2e33; --gold:#d4af37; --gold-1:#f3e5ab; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#ffffff; --surface:#f4f4f5; --text:#18181b; --muted:#52525b; --line:#e4e4e7; --gold:#9a7412; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:17px/1.65 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    a { color:var(--gold); }
+    .layout { display:grid; grid-template-columns: 240px 1fr; max-width:1100px; margin:0 auto; gap:48px; padding:40px 24px 96px; }
+    nav { position:sticky; top:24px; align-self:start; font-size:15px; }
+    nav strong { display:block; margin-bottom:10px; }
+    nav a { display:block; color:var(--muted); text-decoration:none; padding:4px 0; }
+    nav a:hover { color:var(--text); }
+    main { min-width:0; }
+    h1 { font-size:40px; margin:0 0 6px; letter-spacing:-.01em; }
+    .lede { color:var(--muted); margin:0 0 32px; font-size:19px; }
+    h2 { font-size:26px; margin:56px 0 12px; padding-top:8px; border-top:1px solid var(--line); }
+    h3 { font-size:18px; margin:28px 0 6px; }
+    p, li { color:var(--text); }
+    .muted { color:var(--muted); }
+    kbd { font:600 13px/1 -apple-system, sans-serif; padding:3px 7px; border:1px solid var(--line); border-bottom-width:2px; border-radius:6px; background:var(--surface); white-space:nowrap; }
+    .tip { background:var(--surface); border:1px solid var(--line); border-left:3px solid var(--gold); border-radius:10px; padding:14px 18px; margin:18px 0; }
+    table { width:100%; border-collapse:collapse; font-size:15.5px; }
+    td, th { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+    td:first-child { white-space:nowrap; }
+    header { display:flex; align-items:center; gap:12px; margin-bottom:20px; }
+    header .dot { width:12px; height:12px; border-radius:50%; background:#ff3b30; }
+    @media (max-width: 800px) { .layout { grid-template-columns:1fr; gap:8px; } nav { position:static; } }
+  </style>
+</head>
+<body>
+<div class="layout">
+  <nav>
+    <strong>Actor’s Helper Help</strong>
+    <a href="#start">Getting started</a>
+    <a href="#import">Importing scripts</a>
+    <a href="#cast">Choosing your role</a>
+    <a href="#rehearse">Rehearsing</a>
+    <a href="#mic">Microphone</a>
+    <a href="#voices">Voices</a>
+    <a href="#record">Recording self-tapes</a>
+    <a href="#shortcuts">Keyboard shortcuts</a>
+    <a href="#trouble">Troubleshooting</a>
+  </nav>
+  <main>
+    <header><span class="dot"></span><span class="muted">Actor’s Helper for Mac</span></header>
+    <h1>Actor’s Helper Help</h1>
+    <p class="lede">Run lines with scene partners who wait for you, then tape your audition.</p>
+
+    <h2 id="start">Getting started</h2>
+    <ol>
+      <li><strong>Open a script.</strong> Drag it onto the window, or choose <em>File › Import Script…</em> To try the app first, choose <em>Help › Open Sample Script</em>.</li>
+      <li><strong>Pick your role.</strong> In the Cast sheet, tick <em>Me</em> next to the character you’re playing.</li>
+      <li><strong>Rehearse.</strong> Press <kbd>⌘↩</kbd>. Your scene partners read their lines; you say yours.</li>
+      <li><strong>Record.</strong> Press <kbd>⌘2</kbd> for Record mode, then <kbd>⌘R</kbd> to tape a take.</li>
+    </ol>
+    <p>The first time, macOS asks for permission to use the microphone, speech recognition and camera. Actor’s Helper needs these to hear your lines and record takes.</p>
+
+    <h2 id="import">Importing scripts</h2>
+    <p>Actor’s Helper reads <strong>PDF</strong>, <strong>Word (.docx)</strong>, <strong>Final Draft (.fdx)</strong> and <strong>plain text</strong>. It finds the characters, their dialogue, parentheticals, scene headings and stage directions automatically.</p>
+    <ul>
+      <li><strong>Scanned PDFs</strong> (pages that are just pictures) are read with Apple’s text recognition. A sharp, straight scan works best.</li>
+      <li>Title pages, page numbers and revision headers are skipped.</li>
+      <li>Each script opens in its own tab, named after the script.</li>
+    </ul>
+    <div class="tip">Closing an imported script for the first time asks if you want to keep it. Press <kbd>Return</kbd> to save it, or <kbd>⌘⌫</kbd> (Command-Delete) to discard it.</div>
+
+    <h2 id="cast">Choosing your role</h2>
+    <p>Open the Cast sheet any time with the <em>Cast</em> button in the toolbar.</p>
+    <ul>
+      <li><strong>Me:</strong> tick the role (or roles) you’re playing. Everyone else is read aloud.</li>
+      <li><strong>Gender:</strong> used to pick a fitting voice. The app guesses from the script; correct it here if needed.</li>
+      <li><strong>Voice:</strong> leave on <em>Automatic</em>, or choose a specific voice. Click the speaker to hear the character’s first line.</li>
+    </ul>
+
+    <h2 id="rehearse">Rehearsing</h2>
+    <ul>
+      <li>Press <kbd>⌘↩</kbd> to start from the top, or <strong>double-click any line</strong> to start there.</li>
+      <li>Scene partners’ words light up as they’re spoken. Your lines are marked with a blue bar.</li>
+      <li><strong>Auto-Advance</strong> (the waveform button) listens to you and moves on when you finish your line. Turn it off to move on yourself with <kbd>Space</kbd>.</li>
+      <li><kbd>Space</kbd> always skips to the next line, and <kbd>⌘.</kbd> stops.</li>
+    </ul>
+    <h3>How the script looks</h3>
+    <ul>
+      <li><strong>Screenplay format</strong> (<kbd>⇧⌘F</kbd>) shows the script as printed: Courier, standard indents, on a page. Turn it off for a cleaner reading view.</li>
+      <li><strong>Text size:</strong> <kbd>⌘+</kbd> and <kbd>⌘−</kbd>, or <em>Reading Distance</em> in the Text Size menu for big type you can read from across the room.</li>
+      <li><strong>Light or Dark:</strong> <em>Settings › General › Appearance</em>.</li>
+    </ul>
+
+    <h2 id="mic">Microphone</h2>
+    <p>The microphone menu sits at the bottom right of the window. Choose which mic hears you; you can switch at any time, even mid-line. The same mic records your takes.</p>
+    <p>While the app is listening, a small <strong>level meter</strong> moves when it hears you. If it stays flat while you speak, choose another microphone.</p>
+    <div class="tip">AirPods and Bluetooth headsets can switch the Mac’s default input. If the app stops hearing you, check the microphone menu first.</div>
+
+    <h2 id="voices">Voices</h2>
+    <h3>Apple voices (free)</h3>
+    <p>Actor’s Helper uses the voices installed on your Mac. Apple’s <strong>Premium</strong> and <strong>Enhanced</strong> voices sound far better than the defaults. In <em>Settings › Voices</em>, click <em>Open Spoken Content Settings…</em>, then choose <em>System Voice › Manage Voices</em> and download English voices marked Premium (for example Ava, Zoe, Evan or Nathan).</p>
+    <h3>ElevenLabs studio voices (optional)</h3>
+    <ol>
+      <li>Create an ElevenLabs account: <em>Actor’s Helper › Get ElevenLabs Voices…</em> The free plan includes 10,000 characters a month.</li>
+      <li>In ElevenLabs, go to <em>Developers › API Keys</em> and create a key. Turn on <em>Restrict Key</em>, then allow <strong>Text to Speech</strong> and <strong>Voices: Read</strong> (and <strong>User: Read</strong> to see your usage).</li>
+      <li>Paste the key in <em>Settings › Voices</em> and click <em>Save</em>. It’s stored in your Mac’s Keychain.</li>
+    </ol>
+    <p>Each line is generated once and saved on your Mac, so rehearsing a scene again uses no characters. <em>Settings › Voices</em> shows how many lines are saved and how much space they use; <em>Clear…</em> deletes them (they’re generated again, using characters, the next time they’re read). If ElevenLabs can’t be reached, an Apple voice reads the line instead.</p>
+    <p>ElevenLabs voices speak 29 languages, so a character keeps the same voice when a line is in French, Spanish, German, Japanese and more.</p>
+    <h3>Default voices</h3>
+    <p>In <em>Settings › Voices</em>, choose the female and male voices used for characters of that gender. Individual characters can still have their own voice in the Cast sheet.</p>
+
+    <h2 id="record">Recording self-tapes</h2>
+    <p>Press <kbd>⌘2</kbd> for Record mode, then <kbd>⌘R</kbd> to start and stop a take. Your scene partners read their lines during the take, just like in rehearsal.</p>
+    <ul>
+      <li><strong>Layouts:</strong> <em>Overlay</em> puts the script over the camera picture; <em>Side by Side</em> shows them next to each other; <em>Two Screens</em> puts a full-screen camera on your second display. Move the mouse over the camera window to show its controls.</li>
+      <li><strong>Start elsewhere:</strong> double-click a line in the teleprompter to start the next take there.</li>
+      <li><strong>Mirror:</strong> flips the preview only. Recordings are never mirrored.</li>
+      <li><strong>Mic mode:</strong> <em>Voice Isolation</em> (default) removes background noise and room echo from each take; <em>Standard</em> keeps a little room sound; <em>Wide Spectrum</em> leaves it untouched.</li>
+      <li><strong>Effects:</strong> Portrait, Studio Light and Reactions are switched by macOS. Click <em>Control Center</em> in the menu bar, then <em>Video Effects</em>.</li>
+      <li><strong>Takes:</strong> the <em>Takes</em> button opens a drawer with every take. They’re saved in <em>Movies › Actor’s Helper</em>, each with a subtitle file (.srt) timed to your performance.</li>
+    </ul>
+
+    <h2 id="shortcuts">Keyboard shortcuts</h2>
+    <table>
+      <tr><th>Keys</th><th>Action</th></tr>
+      <tr><td><kbd>⌘↩</kbd></td><td>Rehearse from the top</td></tr>
+      <tr><td><kbd>Space</kbd></td><td>Next line</td></tr>
+      <tr><td><kbd>⌘.</kbd></td><td>Stop</td></tr>
+      <tr><td><kbd>⌘1</kbd> / <kbd>⌘2</kbd></td><td>Rehearse mode / Record mode</td></tr>
+      <tr><td><kbd>⌘R</kbd></td><td>Start or stop a take</td></tr>
+      <tr><td><kbd>⇧⌘F</kbd></td><td>Screenplay format on or off</td></tr>
+      <tr><td><kbd>⌘+</kbd> / <kbd>⌘−</kbd></td><td>Larger or smaller text</td></tr>
+      <tr><td><kbd>⇧⌘O</kbd></td><td>Import a script</td></tr>
+      <tr><td><kbd>⌥⌘O</kbd></td><td>Open the sample script</td></tr>
+      <tr><td><kbd>⌘,</kbd></td><td>Settings</td></tr>
+      <tr><td><kbd>⌘⌫</kbd></td><td>Delete, in the “keep this new document?” dialog</td></tr>
+    </table>
+
+    <h2 id="trouble">Troubleshooting</h2>
+    <h3>It says “Listening…” but doesn’t hear me</h3>
+    <p>Watch the level meter while you speak. If it doesn’t move, choose another microphone in the menu at the bottom right. If it moves but nothing appears after “Heard:”, check that Dictation is enabled in <em>System Settings › Keyboard</em>, or press <kbd>Space</kbd> after each line.</p>
+    <h3>The app can’t use the microphone or camera</h3>
+    <p>Allow Actor’s Helper in <em>System Settings › Privacy &amp; Security › Microphone</em>, <em>Speech Recognition</em> and <em>Camera</em>, then quit and reopen the app.</p>
+    <h3>A script imports oddly</h3>
+    <p>Try another format of the same script if you have one (Final Draft files are the most reliable). For scans, a sharper, straighter copy helps.</p>
+    <h3>ElevenLabs voices don’t play</h3>
+    <p>Check <em>Settings › Voices</em>: it shows whether your key works and how many characters are left this month. Without characters left, an Apple voice reads instead.</p>
+
+    <h2>About</h2>
+    <p>Actor’s Helper is free, created by Sean Patterson and developed by Euro Digital Partners LLC. It’s offered as is, without formal support. If it helps you land the part, you can <a href="https://buymeacoffee.com/actorshelper">buy me a coffee</a>.</p>
+  </main>
+</div>
+</body>
+</html>
